@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#e6d7ce",
+                        "surface-variant": "#efe0d6",
+                        "on-secondary-fixed-variant": "#524437",
+                        "tertiary-fixed-dim": "#64d5f4",
+                        "secondary-fixed": "#f5dfcd",
+                        "tertiary-container": "#007f99",
+                        "secondary": "#6b5b4e",
+                        "on-primary-container": "#fffbff",
+                        "primary-container": "#ac6217",
+                        "on-surface": "#221a14",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fff8f5",
+                        "inverse-surface": "#372f28",
+                        "primary": "#8c4b00",
+                        "inverse-on-surface": "#fdeee4",
+                        "on-background": "#221a14",
+                        "secondary-container": "#f5dfcd",
+                        "primary-fixed-dim": "#ffb77c",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fff8f5",
+                        "on-primary-fixed": "#2e1500",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#efe0d6",
+                        "tertiary-fixed": "#b1ebff",
+                        "on-tertiary-fixed-variant": "#004e5e",
+                        "inverse-primary": "#ffb77c",
+                        "outline": "#867466",
+                        "surface": "#fff8f5",
+                        "primary-fixed": "#ffdcc2",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#726153",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#fff1e9",
+                        "on-tertiary-container": "#f9fdff",
+                        "tertiary": "#006579",
+                        "surface-container-high": "#f5e5dc",
+                        "on-secondary-fixed": "#24190f",
+                        "surface-tint": "#904d00",
+                        "surface-container": "#fbebe1",
+                        "on-tertiary-fixed": "#001f27",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#d9c2b3",
+                        "on-primary-fixed-variant": "#6d3900",
+                        "on-surface-variant": "#534438",
+                        "secondary-fixed-dim": "#d8c3b2",
+                        "accent-orange": "#C97A2F",
+                        "editorial-bg": "#F5EEDC",
+                        "editorial-paper": "#FAF7F0",
+                        "editorial-text": "#1A130B",
+                        "editorial-soft": "#3D3024"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem",
+                        "card": "24px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Work Sans"],
+                        "body-lg": ["Literata"],
+                        "display-lg": ["Newsreader"],
+                        "headline-md": ["Newsreader"],
+                        "headline-lg-mobile": ["Newsreader"],
+                        "headline-lg": ["Newsreader"],
+                        "body-md": ["Literata"],
+                        "label-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #F5EEDC; color: #1A130B; scroll-behavior: smooth; }
+        .drop-cap::first-letter {
+            float: left;
+            font-size: 64px;
+            line-height: 1;
+            margin: 0.1em 0.1em 0 0;
+            color: #C97A2F;
+            font-style: italic;
+            font-family: 'Newsreader', serif;
+            font-weight: 600;
+        }
+        .editorial-shadow {
+            box-shadow: 2px 2px 0px 0px rgba(26, 19, 11, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-accent-orange selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20">
+<div class="flex justify-between items-center h-20 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="font-headline-md text-headline-md font-bold text-primary">Lancy</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">首页</a>
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1" href="#">关于我</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">作品</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">联系我</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:opacity-90 transition-opacity editorial-shadow">Get in Touch</button>
+</div>
+</nav>
+<main class="pt-32 pb-20 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Header Block -->
+<header class="mb-20">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-editorial-soft mb-4 block">A FEW WORDS</span>
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg leading-tight">
+                关于 蓝溪，<br/>
+                一个做 <span class="italic text-accent-orange">AI 产品</span> 的人。
+            </h1>
+</header>
+<!-- Main Layout Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-[1fr,1.4fr] gap-12 items-start">
+<!-- Left: Meta Card -->
+<aside class="sticky top-32 bg-editorial-paper border border-editorial-soft/15 rounded-card p-8 editorial-shadow">
+<div class="space-y-6">
+<div class="flex flex-col border-b border-dashed border-editorial-soft/20 pb-4">
+<span class="font-label-sm text-label-sm text-editorial-soft/60 mb-1">NAME</span>
+<span class="font-body-lg text-body-lg text-editorial-text font-medium">蓝溪 / Lancy</span>
+</div>
+<div class="flex flex-col border-b border-dashed border-editorial-soft/20 pb-4">
+<span class="font-label-sm text-label-sm text-editorial-soft/60 mb-1">ROLE</span>
+<span class="font-body-lg text-body-lg text-editorial-text">AI Product Manager</span>
+</div>
+<div class="flex flex-col border-b border-dashed border-editorial-soft/20 pb-4">
+<span class="font-label-sm text-label-sm text-editorial-soft/60 mb-1">BASED</span>
+<span class="font-body-lg text-body-lg text-editorial-text">Shanghai, CN</span>
+</div>
+<div class="flex flex-col border-b border-dashed border-editorial-soft/20 pb-4">
+<span class="font-label-sm text-label-sm text-editorial-soft/60 mb-1">WORKING</span>
+<span class="font-body-lg text-body-lg text-editorial-text">Since 2020</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-editorial-soft/60 mb-1">STATUS</span>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse"></span>
+<span class="font-body-lg text-body-lg text-editorial-text">可接洽合作</span>
+</div>
+</div>
+</div>
+<div class="mt-12 overflow-hidden rounded-xl border border-editorial-soft/10">
+<img alt="Work Context" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A sophisticated, high-end close-up of a designer's workspace at sunset. Warm golden light filters through a window onto a textured cream-colored desk, illuminating a sleek glass pen, a minimalist notebook, and an abstract black sculpture. The scene conveys a mood of quiet contemplation and intellectual focus, adhering to a minimalist editorial aesthetic with deep shadows and soft highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoVVq9CT38X8vNqpJdQRyd_vA6__4X5UA5rzoimP2LXIYOY6EytGpLz3R0_JQWaP7SC95_uknZ9I1Sxrkj-cW14lM6W4hfzxiYnHUuGxxdVyJfqeFytKMkC5grQaIMWgKIbEbChBqCh8FMf46pB5R7U09xj0T-S0nBpx9q5Dd5CntAzHa0IbtI1tsSEpZgJL5DSSV3lyCFQ9ySfTL317Iok_TzatbMF2C_JklUgyWgpht1gTgV0I9pN1y2jLMdX456n5SAfrxqgA"/>
+</div>
+</aside>
+<!-- Right: Bio Body -->
+<article class="space-y-10">
+<div class="space-y-6 text-editorial-soft">
+<p class="font-body-lg text-body-lg drop-cap leading-relaxed">
+                        蓝是远的颜色，溪是慢的路径——这是名字里藏的两种气质，也是我做产品的方式。在快速迭代的 AI 浪潮中，我更倾向于去构建那些能够承载真实价值的长线逻辑。对我而言，产品不仅仅是功能的集合，它更像是一种流动的生命体，需要在算法的刚性与用户情感的柔性之间寻得一种精妙的动态平衡。
+                    </p>
+<p class="font-body-lg text-body-lg leading-relaxed">
+                        我相信好的 AI 产品不是炫技，而是翻译——把复杂的模型能力变成可感知的体验。过去几年里，我专注于将大语言模型（LLM）落地于垂直行业场景，从最初的提示词工程探索，到如今构建复杂的 AI Agent 协作流。在这个过程中，我最在意的始终是：当模型的不确定性遇上用户的确定性需求时，我们如何通过设计逻辑来填补那道鸿沟。
+                    </p>
+<p class="font-body-lg text-body-lg leading-relaxed">
+                        工作之外，我读论文、写公众号，试图用文字留存那些关于技术与人性的碎片化思考。我热爱这种站在十字路口观察的感觉，一边是推演未来的数据逻辑，一边是亘古未变的人类情感。这种双重视角让我保持敏锐，也让我在冷冰冰的代码与参数中，始终能听见那声属于真实世界的呼吸。
+                    </p>
+</div>
+<!-- Skill Tags Row -->
+<div class="pt-8">
+<span class="font-label-sm text-label-sm text-editorial-soft/60 uppercase tracking-widest block mb-6">SKILLS &amp; EXPERTISE</span>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-1.5 rounded-sm border border-accent-orange/30 text-accent-orange font-label-md text-label-md bg-accent-orange/5">LLM 应用</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">AI Agent</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">产品策略</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">用户洞察</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">0→1 产品</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">数据驱动</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">提示词工程</span>
+<span class="px-4 py-1.5 rounded-sm border border-editorial-soft/20 text-editorial-soft font-label-md text-label-md hover:bg-editorial-soft hover:text-editorial-paper transition-colors cursor-default">跨团队协作</span>
+</div>
+</div>
+<!-- Quote Block -->
+<div class="border-l-4 border-accent-orange pl-8 py-4 my-12 italic text-editorial-soft/80">
+<p class="font-headline-md text-headline-md leading-relaxed">
+                        “技术应当是静默的，直到它被赋予了回应人类渴求的温度。”
+                    </p>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 border-t border-dashed border-outline-variant bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-center py-12 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop gap-unit">
+<div class="font-headline-md text-headline-md text-primary">Lancy</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Lancy AI Product Management. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">Twitter</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">Medium</a>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle micro-interaction for the card following mouse a bit
+        const card = document.querySelector('aside');
+        document.addEventListener('mousemove', (e) => {
+            if (window.innerWidth > 1024) {
+                const xAxis = (window.innerWidth / 2 - e.pageX) / 50;
+                const yAxis = (window.innerHeight / 2 - e.pageY) / 50;
+                card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+            }
+        });
+
+        // Skill tags hover effect
+        document.querySelectorAll('.skill-tag').forEach(tag => {
+            tag.addEventListener('mouseenter', () => {
+                tag.style.transform = 'translateY(-2px)';
+            });
+            tag.addEventListener('mouseleave', () => {
+                tag.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>

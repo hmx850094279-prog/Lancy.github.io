@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | Lancy Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-dim": "#e6d7ce",
+                "surface-variant": "#efe0d6",
+                "on-secondary-fixed-variant": "#524437",
+                "tertiary-fixed-dim": "#64d5f4",
+                "secondary-fixed": "#f5dfcd",
+                "tertiary-container": "#007f99",
+                "secondary": "#6b5b4e",
+                "on-primary-container": "#fffbff",
+                "primary-container": "#ac6217",
+                "on-surface": "#221a14",
+                "on-error": "#ffffff",
+                "on-error-container": "#93000a",
+                "surface-container-lowest": "#ffffff",
+                "surface-bright": "#fff8f5",
+                "inverse-surface": "#372f28",
+                "primary": "#8c4b00",
+                "inverse-on-surface": "#fdeee4",
+                "on-background": "#221a14",
+                "secondary-container": "#f5dfcd",
+                "primary-fixed-dim": "#ffb77c",
+                "on-tertiary": "#ffffff",
+                "background": "#fff8f5",
+                "on-primary-fixed": "#2e1500",
+                "error-container": "#ffdad6",
+                "surface-container-highest": "#efe0d6",
+                "tertiary-fixed": "#b1ebff",
+                "on-tertiary-fixed-variant": "#004e5e",
+                "inverse-primary": "#ffb77c",
+                "outline": "#867466",
+                "surface": "#f5eedc",
+                "primary-fixed": "#ffdcc2",
+                "on-primary": "#ffffff",
+                "on-secondary-container": "#726153",
+                "error": "#ba1a1a",
+                "surface-container-low": "#fff1e9",
+                "on-tertiary-container": "#f9fdff",
+                "tertiary": "#006579",
+                "surface-container-high": "#f5e5dc",
+                "on-secondary-fixed": "#24190f",
+                "surface-tint": "#904d00",
+                "surface-container": "#fbebe1",
+                "on-tertiary-fixed": "#001f27",
+                "on-secondary": "#ffffff",
+                "outline-variant": "#d9c2b3",
+                "on-primary-fixed-variant": "#6d3900",
+                "on-surface-variant": "#534438",
+                "secondary-fixed-dim": "#d8c3b2",
+                "editorial-accent": "#C97A2F",
+                "editorial-text": "#1A130B"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "gutter": "24px",
+                "margin-mobile": "20px",
+                "margin-desktop": "64px",
+                "unit": "8px",
+                "container-max": "1280px",
+                "container_padding_x_mobile": "24px",
+                "element_gap": "24px",
+                "container_padding_x": "80px",
+                "grid_gutter": "32px",
+                "header_height": "140px",
+                "max_width": "1280px",
+                "section_gap": "120px"
+        },
+        "fontFamily": {
+                "label-sm": [
+                        "Work Sans"
+                ],
+                "body-lg": [
+                        "Literata"
+                ],
+                "display-lg": [
+                        "Newsreader"
+                ],
+                "headline-md": [
+                        "Newsreader"
+                ],
+                "headline-lg-mobile": [
+                        "Newsreader"
+                ],
+                "headline-lg": [
+                        "Newsreader"
+                ],
+                "body-md": [
+                        "Literata"
+                ],
+                "label-md": [
+                        "Work Sans"
+                ],
+                "headline-xl": ["Newsreader"],
+                "accent-italic": ["Newsreader"]
+        },
+        "fontSize": {
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg": [
+                        "64px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "28px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>.paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDP27IRJvqgZaVodUN-EVWmo4UFoJuKnNWavnYaPVFgjiNzbZYBkgkAFZKFrPMF4tWv2Z1MxSYxIBEgKglx6UiHd2nWYwzgek0SutpFg4xFVLP3pf0_hb-Q-4xu1DzLh0HVuClZOCXu4TNnkailchHdPOvpsXsAQP-TP9KHdpGhzoAr_efuX9viNlz2tW3hmWGeF1Ul86qIjHxSddw2hXG6B6pVnJrxAfHJBYshUh5-nj6Y1ZtQv5nxyXmmi8FNR4jPQRZ_iQ3Pqg);
+    background-repeat: repeat
+    }
+.orange-radial-glow {
+    background: radial-gradient(circle at 10% 20%, rgba(201, 122, 47, 0.05) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(154, 79, 26, 0.08) 0%, transparent 50%)
+    }
+.contact-card-hover:hover {
+    transform: translatex(6px);
+    color: #C97A2F
+    }
+.gradient-avatar {
+    background: linear-gradient(135deg, #C97A2F 0%, #9A4F1A 100%)
+    }</style>
+</head>
+<body class="bg-surface paper-texture min-h-screen text-editorial-text">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full h-[140px] bg-surface/80 backdrop-blur-xl z-50 transition-opacity active:opacity-70">
+<nav class="flex justify-between items-center h-[140px] px-container_padding_x_mobile md:px-container_padding_x max-w-max_width mx-auto">
+<div class="font-accent-italic text-headline-lg text-editorial-accent">L.</div>
+<div class="hidden md:flex gap-10">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-editorial-accent transition-colors duration-300" href="#">首页</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-editorial-accent transition-colors duration-300" href="#">关于我</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-editorial-accent border-b border-editorial-accent/30 pb-1 hover:text-editorial-accent transition-colors duration-300" href="#">联系我</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-editorial-accent transition-colors duration-300" href="#">作品</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-editorial-accent">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-[220px] pb-section_gap px-container_padding_x_mobile md:px-container_padding_x max-w-max_width mx-auto orange-radial-glow relative overflow-hidden">
+<!-- Header Block -->
+<section class="text-center mb-16 md:mb-24">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-4 block">GET IN TOUCH</span>
+<h2 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-editorial-text mb-6">
+                来 <span class="font-accent-italic italic text-editorial-accent">聊聊</span> 吧。
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                无论是新的项目合作，还是关于设计的深度探讨，我随时准备聆听您的想法。
+            </p>
+</section>
+<!-- Two-Column Grid -->
+<div class="grid grid-cols-1 md:grid-cols-[320px,1fr] gap-12 md:gap-[60px] items-start">
+<!-- Left: Avatar Card -->
+<div class="aspect-square gradient-avatar rounded-[28px] flex items-center justify-center shadow-xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<span class="font-accent-italic italic text-surface text-[120px] select-none">L</span>
+<!-- Subtle texture overlay inside card -->
+<div class="absolute inset-0 opacity-10 pointer-events-none paper-texture"></div>
+</div>
+<!-- Right: Contact List Stack -->
+<div class="flex flex-col gap-6">
+<!-- WeChat Card -->
+<a class="group flex items-center justify-between p-8 bg-surface-container-low rounded-xl border border-transparent hover:border-editorial-accent/20 contact-card-hover transition-all duration-300 ease-out" href="#">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full text-editorial-text group-hover:text-editorial-accent transition-colors">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-1 group-hover:text-editorial-accent transition-colors">WeChat</p>
+<p class="font-headline-lg text-headline-lg text-editorial-text group-hover:text-editorial-text transition-colors">Lancy_Studio</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-editorial-accent group-hover:translate-x-2 transition-all" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<!-- GitHub Card -->
+<a class="group flex items-center justify-between p-8 bg-surface-container-low rounded-xl border border-transparent hover:border-editorial-accent/20 contact-card-hover transition-all duration-300 ease-out" href="#">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full text-editorial-text group-hover:text-editorial-accent transition-colors">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-1 group-hover:text-editorial-accent transition-colors">GitHub</p>
+<p class="font-headline-lg text-headline-lg text-editorial-text group-hover:text-editorial-text transition-colors">lancy-design</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-editorial-accent group-hover:translate-x-2 transition-all" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<!-- Xiaohongshu Card -->
+<a class="group flex items-center justify-between p-8 bg-surface-container-low rounded-xl border border-transparent hover:border-editorial-accent/20 contact-card-hover transition-all duration-300 ease-out" href="#">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full text-editorial-text group-hover:text-editorial-accent transition-colors">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-1 group-hover:text-editorial-accent transition-colors">Xiaohongshu</p>
+<p class="font-headline-lg text-headline-lg text-editorial-text group-hover:text-editorial-text transition-colors">Lancy的小宇宙</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-editorial-accent group-hover:translate-x-2 transition-all" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-grid_gutter border-t border-dashed border-outline-variant bg-surface mt-section_gap">
+<div class="flex flex-col md:flex-row justify-between items-center px-container_padding_x_mobile md:px-container_padding_x max-w-max_width mx-auto gap-4">
+<div class="font-accent-italic text-headline-lg text-editorial-accent">L.</div>
+<div class="font-body-md text-body-md text-on-surface-variant">
+                © 2024 Lancy. All rights reserved.
+            </div>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-editorial-accent underline transition-all duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-editorial-accent underline transition-all duration-200" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle mouse move effect on the radial background
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            const main = document.querySelector('main');
+            main.style.background = `radial-gradient(circle at ${x * 100}% ${y * 100}%, rgba(201, 122, 47, 0.08) 0%, transparent 60%)`;
+        });
+
+        // Initialize Material Symbols
+        const icons = document.querySelectorAll('[data-icon]');
+        icons.forEach(icon => {
+            icon.classList.add('material-symbols-outlined');
+            icon.innerText = icon.dataset.icon;
+            if (icon.dataset.weight === 'fill') {
+                icon.style.fontVariationSettings = "'FILL' 1";
+            }
+        });
+    </script>
+</body></html>
